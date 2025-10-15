@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Wizyta_u_weterynarza</string>
+    <string name="wizyta_u_weterynarza">Wizyta u weterynarza</string>
+    <string name="ile_ma_lat">Ile ma lat? 0</string>
+</resources>
